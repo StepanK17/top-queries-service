@@ -1,0 +1,17 @@
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Build artifacts
+bin/
+dist/
+tmp/
+*.out
+*.test
+coverage.out
+
+# OS / editor files
+.DS_Store
+.idea/
+.vscode/

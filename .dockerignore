@@ -1,0 +1,10 @@
+.git
+.idea
+.vscode
+tmp
+bin
+dist
+coverage.out
+*.test
+.env
+README.local.md
